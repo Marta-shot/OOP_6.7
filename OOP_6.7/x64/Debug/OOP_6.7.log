@@ -1,0 +1,23 @@
+﻿  OOP_6.7.cpp
+C:\Users\marth\OneDrive\Documents\Григорович\OOP_6.7\OOP_6.7\Array.h(25,37): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'OOP_6.7.cpp')
+  
+C:\Users\marth\OneDrive\Documents\Григорович\OOP_6.7\OOP_6.7\Array.h(26,25): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'OOP_6.7.cpp')
+  
+C:\Users\marth\OneDrive\Documents\Григорович\OOP_6.7\OOP_6.7\Array.h(27,54): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'OOP_6.7.cpp')
+  
+C:\Users\marth\OneDrive\Documents\Григорович\OOP_6.7\OOP_6.7\Array.h(28,56): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'OOP_6.7.cpp')
+  
+C:\Users\marth\OneDrive\Documents\Григорович\OOP_6.7\OOP_6.7\Array.h(40,36): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'OOP_6.7.cpp')
+  
+C:\Users\marth\OneDrive\Documents\Григорович\OOP_6.7\OOP_6.7\Array.h(42,31): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'OOP_6.7.cpp')
+  
+C:\Users\marth\OneDrive\Documents\Григорович\OOP_6.7\OOP_6.7\Array.h(43,43): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'OOP_6.7.cpp')
+  
+  OOP_6.7.vcxproj -> C:\Users\marth\OneDrive\Documents\Григорович\OOP_6.7\x64\Debug\OOP_6.7.exe
